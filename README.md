@@ -1,1 +1,1 @@
-# my-api
+{"success":true,"service":"qibla","data":{"qibla_direction":48.67,"compass_bearing":"NE","location":{"latitude":41.8781,"longitude":-87.6298},"kaaba_coordinates":{"latitude":21.4225,"longitude":39.8262},"distance_km":11145.78},"timestamp":"2025-11-30T17:08:56.456Z","api_info":{"sadaqah_jariah":"This API is provided as sadaqah jariah for the Muslim ummah","usage":"Free for everyone"}}
